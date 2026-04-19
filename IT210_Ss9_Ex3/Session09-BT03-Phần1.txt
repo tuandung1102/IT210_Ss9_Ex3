@@ -1,0 +1,5 @@
+Session09-BT03-Phần1
+- Xác định công cụ cần dùng (Cookie hay Session?): Sử dụng Cookie
+	Vì: Cookie được lưu trên trình duyệt của người dùng, có thể đặt thời gian sống (vd: 30 ngày) => đúng yêu cầu đề bài còn Session lưu trên server và 
+	thường chết khi đóng trình duyệt
+- Để chặn bẫy dữ liệu XSS do Hacker nhòm ngó thông qua JavaScript đó là sử dụng HttpOnly
